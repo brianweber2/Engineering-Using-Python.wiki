@@ -20,3 +20,7 @@ Wind Speed: 15.44
 ## Output
 The output should provide you with 4 plots that look like the following below:
 
+![Plot 1](https://github.com/brianweber2/Engineering-Using-Python/blob/master/Dynamic%20Positioning/Jascon%2018%20Heading%20vs%20Hs%20(Dry%20Pipeline)%20-%20Upper%20Bound%20Environment.png)
+![Plot 2](https://github.com/brianweber2/Engineering-Using-Python/blob/master/Dynamic%20Positioning/Jascon%2018%20Heading%20vs%20Hs%20(Flooded%20Pipeline)%20-%20Upper%20Bound%20Environment.png)
+![Plot 3](https://github.com/brianweber2/Engineering-Using-Python/blob/master/Dynamic%20Positioning/Jascon%2018%20Heading%20vs%20Vw%20(Dry%20Pipeline)%20-%20Upper%20Bound%20Environment.png)
+![Plot 4](https://github.com/brianweber2/Engineering-Using-Python/blob/master/Dynamic%20Positioning/Jascon%2018%20Heading%20vs%20Vw%20(Flooded%20Pipeline)%20-%20Upper%20Bound%20Environment.png)
